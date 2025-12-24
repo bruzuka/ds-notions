@@ -1,0 +1,14 @@
+views:
+  - type: table
+    name: Table
+  - type: list
+    name: List
+    order:
+      - file.name
+    indentProperties: true
+    markers: bullet
+  - type: cards
+    name: Cards
+    imageAspectRatio: 1
+    imageFit: contain
+    cardSize: 320
