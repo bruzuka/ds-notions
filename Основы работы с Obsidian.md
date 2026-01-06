@@ -190,10 +190,25 @@ y = F_{m-1}(x) + \gamma_m h_m(x)
 ## 3. Callouts (современные заметки)
 
 Пример блоков, как в Notion:
-> [!note] Важно
+> [!note] note
 > Это ключевой момент в теме.
 
+> [!info] info
+> Это ключевой момент в теме.
+
+> [!tip] tip
+> Частая ошибка — путать bias и variance.
+
 > [!warning] Осторожно
+> Частая ошибка — путать bias и variance.
+
+> [!danger] danger
+> Частая ошибка — путать bias и variance.
+
+> [!example] example
+> Это ключевой момент в теме.
+
+> [!quote] quote
 > Частая ошибка — путать bias и variance.
 
 Типы callouts:
